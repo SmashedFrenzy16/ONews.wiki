@@ -1,0 +1,1 @@
+Copyright © SmashedFrenzy16 and SmashedFrenzy16 Studios under the Apache 2.0 License
